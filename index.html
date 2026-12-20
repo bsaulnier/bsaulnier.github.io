@@ -1,30 +1,572 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Welcome | B.Saulnier</title>
-    <meta name="generator" content="VuePress 1.9.7">
-    
-    <meta name="description" content="Success is not final... failure is not fatal!">
-    
-    <link rel="preload" href="/assets/css/0.styles.0de64b76.css" as="style"><link rel="preload" href="/assets/js/app.37615c76.js" as="script"><link rel="preload" href="/assets/js/2.c1191a3f.js" as="script"><link rel="preload" href="/assets/js/6.a36e5307.js" as="script"><link rel="prefetch" href="/assets/js/10.251be816.js"><link rel="prefetch" href="/assets/js/11.256fa662.js"><link rel="prefetch" href="/assets/js/12.36723c90.js"><link rel="prefetch" href="/assets/js/13.409af467.js"><link rel="prefetch" href="/assets/js/14.da58e9c7.js"><link rel="prefetch" href="/assets/js/15.416cff63.js"><link rel="prefetch" href="/assets/js/16.3e608b82.js"><link rel="prefetch" href="/assets/js/17.064702c2.js"><link rel="prefetch" href="/assets/js/18.b7eaae9b.js"><link rel="prefetch" href="/assets/js/19.db4a9447.js"><link rel="prefetch" href="/assets/js/3.8e6e9421.js"><link rel="prefetch" href="/assets/js/4.1553c1b0.js"><link rel="prefetch" href="/assets/js/5.2fd13d5f.js"><link rel="prefetch" href="/assets/js/7.d652917f.js"><link rel="prefetch" href="/assets/js/8.04306932.js"><link rel="prefetch" href="/assets/js/9.a4477ed1.js">
-    <link rel="stylesheet" href="/assets/css/0.styles.0de64b76.css">
-  </head>
-  <body>
-    <div id="app" data-server-rendered="true"><div class="theme-container no-sidebar"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/" aria-current="page" class="home-link router-link-exact-active router-link-active"><!----> <span class="site-name">B.Saulnier</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/about/" class="nav-link">
-  About
-</a></div><div class="nav-item"><a href="/experience/" class="nav-link">
-  Experience
-</a></div><div class="nav-item"><a href="/phd/" class="nav-link">
-  PhD
-</a></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><a href="/about/" class="nav-link">
-  About
-</a></div><div class="nav-item"><a href="/experience/" class="nav-link">
-  Experience
-</a></div><div class="nav-item"><a href="/phd/" class="nav-link">
-  PhD
-</a></div> <!----></nav>  <!----> </aside> <main class="page"> <div class="theme-default-content content__default"><p><img src="/assets/img/machine_learning.50a20703.png" alt="machine_learning.png"></p> <p>© <a href="https://xkcd.com/1838/" target="_blank" rel="noopener noreferrer">xkcd<span><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg> <span class="sr-only">(opens new window)</span></span></a></p></div> <footer class="page-edit"><!----> <!----></footer> <!----> </main></div><div class="global-ui"></div></div>
-    <script src="/assets/js/app.37615c76.js" defer></script><script src="/assets/js/2.c1191a3f.js" defer></script><script src="/assets/js/6.a36e5307.js" defer></script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boris Saulnier</title>
+  <meta name="description" content="Boris Saulnier — Quantitative Analyst, Systems Architect &amp; Technologist (PhD).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfcfb;
+      --surface: #ffffff;
+      --ink: #14171c;
+      --ink-secondary: #4a5260;
+      --ink-muted: #7a8394;
+      --accent: #1d3b5c;
+      --accent-soft: #eef3f8;
+      --border: #e6e8ec;
+      --rail: #e2e5ea;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    /* Header */
+    header {
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--ink-secondary);
+    }
+
+    /* Section */
+    main {
+      padding-top: 44px;
+    }
+
+    .section-label {
+      margin: 0 0 28px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* Chronological Timeline */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .entry {
+      display: grid;
+      grid-template-columns: 168px 24px 1fr;
+      gap: 0 12px;
+      position: relative;
+    }
+
+    .entry-date {
+      padding-top: 2px;
+      padding-bottom: 28px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .entry-rail {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .entry-rail::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background-color: var(--rail);
+    }
+
+    .entry:first-child .entry-rail::before {
+      top: 10px;
+    }
+
+    .entry:last-child .entry-rail::before {
+      bottom: calc(100% - 10px);
+    }
+
+    .entry-dot {
+      position: relative;
+      z-index: 1;
+      margin-top: 7px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--bg);
+      border: 1.5px solid #b4bcc9;
+      flex-shrink: 0;
+    }
+
+    .entry-body {
+      padding-bottom: 28px;
+    }
+
+    .entry:last-child .entry-date,
+    .entry:last-child .entry-body {
+      padding-bottom: 0;
+    }
+
+    .entry-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .entry-org {
+      margin: 2px 0 0;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .entry-org .institution {
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .entry-org .location {
+      color: var(--ink-muted);
+    }
+
+    .entry-org .dot {
+      margin: 0 6px;
+      color: #c7cdd6;
+    }
+
+    /* Sub-entries (Strategy Consultant & Academic) */
+    .sub-entries {
+      list-style: none;
+      margin: 10px 0 0;
+      padding: 10px 14px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .sub-entries li {
+      display: grid;
+      grid-template-columns: 146px 1fr;
+      align-items: baseline;
+      gap: 2px 12px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+    }
+
+    .sub-entries li + li {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .sub-date {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .sub-entries .institution {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .sub-entries .location {
+      color: var(--ink-muted);
+    }
+
+    .sub-entries .dot {
+      margin: 0 6px;
+      color: #c7cdd6;
+    }
+
+    .sub-meta {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    .sub-meta p {
+      margin: 0;
+    }
+
+    .sub-meta p + p {
+      margin-top: 2px;
+    }
+
+    .sub-label {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .thesis-title {
+      color: var(--ink);
+      font-style: italic;
+    }
+
+    /* Current Position Highlight */
+    .entry.is-current .entry-dot {
+      width: 9px;
+      height: 9px;
+      margin-top: 6px;
+      background-color: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .badge-current {
+      display: inline-block;
+      padding: 2px 8px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border-radius: 4px;
+    }
+
+    .entry.is-current .entry-title {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .contact-note {
+      color: var(--ink-secondary);
+    }
+
+    .contact-note code {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--ink);
+      background-color: var(--accent-soft);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .page {
+        padding: 44px 20px 64px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .entry {
+        grid-template-columns: 18px 1fr;
+        gap: 0 12px;
+      }
+
+      .entry-date {
+        grid-column: 2;
+        grid-row: 1;
+        padding-top: 0;
+        padding-bottom: 2px;
+        font-size: 12px;
+      }
+
+      .entry-rail {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+      }
+
+      .entry-body {
+        grid-column: 2;
+        grid-row: 2;
+        padding-bottom: 26px;
+      }
+
+      .entry:last-child .entry-date {
+        padding-bottom: 4px;
+      }
+
+      .sub-entries li {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 13px;
+      }
+
+      .page {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .sub-entries {
+        background: #ffffff;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Boris Saulnier</h1>
+      <p class="subtitle">Quantitative Analyst, Systems Architect &amp; Technologist &middot; PhD</p>
+    </header>
+
+    <main>
+      <h2 class="section-label">Background &amp; Experience</h2>
+
+      <ol class="timeline">
+        <!-- Télécom Paris -->
+        <li class="entry">
+          <div class="entry-date">1994 – 1997</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">M.Eng. (Diplôme d'Ingénieur)</h3>
+            <p class="entry-org">
+              <span class="institution">Télécom Paris</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Paris, France</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- Strategy Consultant: IDATE & OPT -->
+        <li class="entry">
+          <div class="entry-date">Sep 1997 – Jun 2001</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Strategy Consultant</h3>
+            <ul class="sub-entries">
+              <li>
+                <span class="sub-date">Sep 1997 – Dec 1999</span>
+                <span>
+                  <span class="institution">IDATE</span>
+                  <span class="dot">&middot;</span>
+                  <span class="location">Montpellier, France</span>
+                </span>
+              </li>
+              <li>
+                <span class="sub-date">Jan 2000 – Jun 2001</span>
+                <span>
+                  <span class="institution">OPT (Office des Postes et Télécommunications)</span>
+                  <span class="dot">&middot;</span>
+                  <span class="location">Tahiti, French Polynesia</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Graduate Studies & PhD -->
+        <li class="entry">
+          <div class="entry-date">Sep 2001 – Sep 2006</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Graduate Studies &amp; PhD</h3>
+            <p class="entry-org">
+              <span class="location">Paris, France</span>
+            </p>
+            <ul class="sub-entries">
+              <li>
+                <span class="sub-date">Sep 2001 – Sep 2002</span>
+                <div>
+                  <span class="institution">M.Sc. in Theoretical Computer Science</span>
+                  <span class="dot">&middot;</span>
+                  <span>Université Paris Diderot</span>
+                </div>
+              </li>
+              <li>
+                <span class="sub-date">Sep 2002 – Sep 2003</span>
+                <div>
+                  <span class="institution">M.A. in Epistemology</span>
+                  <span class="dot">&middot;</span>
+                  <span>Université Paris 1 Panthéon-Sorbonne</span>
+                </div>
+              </li>
+              <li>
+                <span class="sub-date">Sep 2003 – Sep 2006</span>
+                <div>
+                  <span class="institution">PhD in Computer Science</span>
+                  <span class="dot">&middot;</span>
+                  <span>École Normale Supérieure (ENS) &amp; Université Paris Diderot</span>
+                  <div class="sub-meta">
+                    <p><span class="sub-label">Thesis:</span> <span class="thesis-title">Multiscale aspects of information: from physics to biology</span></p>
+                    <p><span class="sub-label">Advisors:</span> Giuseppe Longo (Computer Science, ENS / CNRS) &amp; Francis Bailly (Physics, CNRS)</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Merrill Lynch -->
+        <li class="entry">
+          <div class="entry-date">Jan 2007 – Mar 2009</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Quantitative Analyst &mdash; Interest Rates Derivatives</h3>
+            <p class="entry-org">
+              <span class="institution">Merrill Lynch</span>
+              <span class="dot">&middot;</span>
+              <span class="location">London, UK</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- Thomson Reuters -->
+        <li class="entry">
+          <div class="entry-date">Jul 2009 – Apr 2011</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Quantitative Analyst &mdash; Interest Rates, FX &amp; Credit</h3>
+            <p class="entry-org">
+              <span class="institution">Thomson Reuters (Refinitiv)</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Paris, France</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- HSBC -->
+        <li class="entry">
+          <div class="entry-date">May 2011 – Jun 2012</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Quantitative Analyst &mdash; Equity Derivatives, Convertible Bonds &amp; FX</h3>
+            <p class="entry-org">
+              <span class="institution">HSBC</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Paris, France</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- Total Trading & Shipping -->
+        <li class="entry">
+          <div class="entry-date">Jan 2013 – Jan 2020</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Senior Quantitative Analyst &amp; Data Scientist</h3>
+            <p class="entry-org">
+              <span class="institution">Total Trading &amp; Shipping (TOTSA)</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Geneva, Switzerland</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- Credit Suisse -->
+        <li class="entry">
+          <div class="entry-date">Mar 2020 – Jul 2021</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Big Data Team Lead</h3>
+            <p class="entry-org">
+              <span class="institution">Credit Suisse</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Lausanne, Switzerland</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- Ocean Leonid -->
+        <li class="entry">
+          <div class="entry-date">Aug 2021 – Feb 2023</div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">CTO &amp; Head of Quant</h3>
+            <p class="entry-org">
+              <span class="institution">Ocean Leonid Investments</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Geneva, Switzerland</span>
+            </p>
+          </div>
+        </li>
+
+        <!-- ADIA (Current — no start date) -->
+        <li class="entry is-current">
+          <div class="entry-date"><span class="badge-current">Current</span></div>
+          <div class="entry-rail" aria-hidden="true"><span class="entry-dot"></span></div>
+          <div class="entry-body">
+            <h3 class="entry-title">Quant Research &amp; Development Lead</h3>
+            <p class="entry-org">
+              <span class="institution">Abu Dhabi Investment Authority (ADIA)</span>
+              <span class="dot">&middot;</span>
+              <span class="location">Abu Dhabi, UAE</span>
+            </p>
+          </div>
+        </li>
+      </ol>
+    </main>
+
+    <footer>
+      <span class="contact-note">You can reach me at <code>myfirstname.mylastname at gmail.com</code></span>
+    </footer>
+  </div>
+</body>
 </html>
